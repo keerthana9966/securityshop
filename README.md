@@ -133,7 +133,7 @@ See [`docs/vulnerability_documentation.md`](docs/vulnerability_documentation.md)
 
 ```bash
 # 1. Navigate to the vulnerable version
-cd SecureShop/vulnerable_version
+cd securityshop/vulnerable_version
 
 # 2. Create a virtual environment
 python -m venv venv
@@ -178,7 +178,7 @@ In the search box, try:
 
 ```bash
 # 1. Navigate to the fixed version
-cd SecureShop/fixed_version
+cd securityshop/fixed_version
 
 # 2. Create a virtual environment (separate from vulnerable)
 python -m venv venv
@@ -229,7 +229,7 @@ See [`docs/zap_scanning_guide.md`](docs/zap_scanning_guide.md) for full step-by-
 
 ```bash
 # Run tests for vulnerable version
-cd SecureShop
+cd securityshop
 pip install pytest
 pytest tests/test_vulnerable.py -v
 
@@ -260,7 +260,7 @@ Place all screenshots in the `evidence/` folder. See [`evidence/README.md`](evid
 
 ```bash
 # 1. Initialise git repository (from SecureShop root)
-cd SecureShop
+cd securityshop
 git init
 
 # 2. Add all files
